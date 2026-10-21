@@ -1,0 +1,251 @@
+{
+  "site": {
+    "iterations": 600000,
+    "salt": "x2pvpSdKMN/3k5EJp9h0XA=="
+  },
+  "metricool": {
+    "brandId": "6008751",
+    "fuseau": "Europe/Paris",
+    "requetes": {
+      "instagram": {
+        "metrics": [
+          "IGEV01",
+          "IGEV43",
+          "IGEV44",
+          "IGEV04",
+          "IGEV22",
+          "IGEV16",
+          "IGEV05",
+          "IGEV06",
+          "IGEV19",
+          "IGEV20",
+          "IGEV21",
+          "IGEV09",
+          "IGEV13",
+          "IGEV14",
+          "IGEV40",
+          "IGEV15",
+          "IGEV17",
+          "IGEV23",
+          "IGEV30",
+          "IGEV31",
+          "IGEV25",
+          "IGEV42"
+        ]
+      },
+      "facebook": {
+        "metrics": [
+          "FBEV17",
+          "FBEV47",
+          "FBEV48",
+          "FBEV04",
+          "FBEV21",
+          "FBEV35",
+          "FBEV49",
+          "FBEV03",
+          "FBEV18",
+          "FBEV19",
+          "FBEV34",
+          "FBEV16",
+          "FBEV13",
+          "FBEV14",
+          "FBEV15",
+          "FBEV22",
+          "FBEV26"
+        ]
+      },
+      "linkedin": {
+        "metrics": [
+          "LIEV01",
+          "LIEV04",
+          "LIEV22",
+          "LIEV21",
+          "LIEV24",
+          "LIEV23",
+          "LIEV20",
+          "LIEV28",
+          "LIEV31",
+          "LIEV30",
+          "LIEV02"
+        ]
+      },
+      "pinterest": {
+        "metrics": [
+          "PIEV01",
+          "PIEV02",
+          "PIEV04",
+          "PIEV05",
+          "PIEV06",
+          "PIEV07",
+          "PIEV09"
+        ]
+      },
+      "posts_instagram": {
+        "metrics": [
+          "IGPO01",
+          "IGPO03",
+          "IGPO06",
+          "IGPO07",
+          "IGPO28",
+          "IGPO14",
+          "IGPO10",
+          "IGPO12",
+          "IGPO13",
+          "IGPO08",
+          "IGPO27",
+          "IGPO15"
+        ]
+      },
+      "reels_instagram": {
+        "metrics": [
+          "IGRE01",
+          "IGRE03",
+          "IGRE06",
+          "IGRE23",
+          "IGRE11",
+          "IGRE08",
+          "IGRE09",
+          "IGRE10",
+          "IGRE12",
+          "IGRE21"
+        ]
+      },
+      "posts_facebook": {
+        "metrics": [
+          "FBPO01",
+          "FBPO03",
+          "FBPO06",
+          "FBPO07",
+          "FBPO11",
+          "FBPO12",
+          "FBPO13",
+          "FBPO08",
+          "FBPO14",
+          "FBPO23",
+          "FBPO10"
+        ]
+      },
+      "reels_facebook": {
+        "metrics": [
+          "FBRE01",
+          "FBRE05",
+          "FBRE06",
+          "FBRE10",
+          "FBRE08",
+          "FBRE07",
+          "FBRE12",
+          "FBRE13"
+        ]
+      },
+      "posts_linkedin": {
+        "metrics": [
+          "LIPO01",
+          "LIPO04",
+          "LIPO08",
+          "LIPO12",
+          "LIPO13",
+          "LIPO09",
+          "LIPO10",
+          "LIPO18",
+          "LIPO9999"
+        ]
+      },
+      "pins_pinterest": {
+        "metrics": [
+          "PIPO01",
+          "PIPO03",
+          "PIPO07",
+          "PIPO08",
+          "PIPO09",
+          "PIPO10",
+          "PIPO11"
+        ]
+      },
+      "audience_facebook_pays": {
+        "metrics": [
+          "FBDP03",
+          "FBDP04"
+        ]
+      },
+      "audience_facebook_villes": {
+        "metrics": [
+          "FBDC03",
+          "FBDC04"
+        ]
+      },
+      "audience_instagram_pays": {
+        "metrics": [
+          "IGDP01",
+          "IGDP02"
+        ]
+      },
+      "audience_instagram_villes": {
+        "metrics": [
+          "IGDC01",
+          "IGDC02"
+        ]
+      },
+      "audience_linkedin_pays": {
+        "metrics": [
+          "LIDC01",
+          "LIDC02"
+        ]
+      },
+      "audience_linkedin_zones": {
+        "metrics": [
+          "LIDA01",
+          "LIDA02"
+        ]
+      },
+      "audience_linkedin_secteurs": {
+        "metrics": [
+          "LIDI01",
+          "LIDI02"
+        ]
+      },
+      "audience_linkedin_fonctions": {
+        "metrics": [
+          "LIDF01",
+          "LIDF02"
+        ]
+      },
+      "audience_linkedin_niveaux": {
+        "metrics": [
+          "LIDS01",
+          "LIDS02"
+        ]
+      },
+      "concurrents_facebook": {
+        "metrics": [
+          "FBCO13",
+          "FBCO06",
+          "FBCO07",
+          "FBCO08",
+          "FBCO10"
+        ]
+      },
+      "concurrents_instagram": {
+        "metrics": [
+          "IGCO02",
+          "IGCO03",
+          "IGCO07",
+          "IGCO08",
+          "IGCO12",
+          "IGCO10"
+        ]
+      },
+      "hashtags_instagram": {
+        "metrics": [
+          "IGHT01",
+          "IGHT03",
+          "IGHT06",
+          "IGHT04"
+        ]
+      }
+    },
+    "concurrents": {
+      "facebook": [],
+      "instagram": []
+    }
+  }
+}
