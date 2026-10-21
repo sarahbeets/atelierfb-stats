@@ -27,6 +27,10 @@ Toutes les commandes demandent le mot de passe dans la variable `AFB_MOT_DE_PASS
 
 Dépendance Python : `cryptography`.
 
+## Logos des réseaux
+
+Les fichiers officiels des logos peuvent être déposés dans `src/img/reseaux/` sous les noms `instagram`, `facebook`, `linkedin` et `pinterest` (en .svg, .png, .webp ou .jpg). Ils s'affichent alors dans les bandeaux, la synthèse et les graphiques après `python3 scripts/build.py`. Sans fichier, une pastille aux couleurs du réseau les remplace.
+
 ## Changer le mot de passe
 
 1. `AFB_MOT_DE_PASSE=ancien AFB_NOUVEAU_MOT_DE_PASSE=nouveau python3 scripts/donnees.py changer-mot-de-passe`

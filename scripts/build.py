@@ -31,6 +31,23 @@ def polices() -> str:
     return "\n".join(regles)
 
 
+RESEAUX = ("instagram", "facebook", "linkedin", "pinterest")
+TYPES_LOGO = {".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg"}
+
+
+def logos_reseaux() -> dict:
+    """Logos officiels déposés dans src/img/reseaux (instagram.png, facebook.svg...). Facultatifs."""
+    dossier = SRC / "img" / "reseaux"
+    logos = {}
+    for reseau in RESEAUX:
+        for ext, mime in TYPES_LOGO.items():
+            fichier = dossier / (reseau + ext)
+            if fichier.exists():
+                logos[reseau] = data_uri(fichier, mime)
+                break
+    return logos
+
+
 def page(donnees, cle_, mode: str) -> str:
     site = config()["site"]
     mois = donnees.get("months", [])
@@ -46,6 +63,7 @@ def page(donnees, cle_, mode: str) -> str:
         "__LOGO_BLANC__": data_uri(SRC / "img" / "logo-blanc.webp", "image/webp"),
         "__LOGO_FONCE__": data_uri(SRC / "img" / "logo-fonce.webp", "image/webp"),
         "__FAVICON__": data_uri(SRC / "img" / "favicon.png", "image/png"),
+        "__LOGOS__": json.dumps(logos_reseaux()),
         "__MODE__": mode,
         "__CHARGE__": json.dumps(charge),
     }

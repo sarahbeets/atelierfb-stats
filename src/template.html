@@ -310,10 +310,68 @@ footer .out:hover{background:rgba(255,255,255,.12)}
 footer .flogo{width:190px;height:auto;opacity:.95}
 @media (max-width:719px){footer .wrap{grid-template-columns:minmax(0,1fr)}footer .flogo{display:none}footer .ct{grid-template-columns:auto;gap:2px}footer .ct a+.cl{margin-top:10px}}
 
+/* ----- Couleurs et logos des réseaux ----- */
+.net-instagram{--net:#C13584;--net-ink:#B12A79;--net-soft:#FBEAF3;--net-hl:linear-gradient(135deg,#8134AF 0%,#C13584 58%,#DD2A7B 100%);--net-bg:linear-gradient(110deg,#8134AF 0%,#C13584 45%,#DD2A7B 72%,#F58529 100%)}
+.net-facebook{--net:#1877F2;--net-ink:#1468D8;--net-soft:#E8F1FE;--net-hl:#166FE5;--net-bg:#166FE5}
+.net-linkedin{--net:#0A66C2;--net-ink:#0A66C2;--net-soft:#E7F0F9;--net-hl:#0A66C2;--net-bg:#0A66C2}
+.net-pinterest{--net:#E60023;--net-ink:#D3001F;--net-soft:#FDE8EB;--net-hl:#E60023;--net-bg:#E60023}
+.sec[class*="net-"] .net-banner{background:var(--net-bg)}
+.sec[class*="net-"] .net-banner .chip{color:var(--net-ink)}
+.sec[class*="net-"] .kpi.hl,.sec[class*="net-"] .feature,.sec[class*="net-"] .note-card.taupe,.sec[class*="net-"] .ahead .tag{background:var(--net-hl)}
+.sec[class*="net-"] .eyebrow,.sec[class*="net-"] .detail-title,.sec[class*="net-"] .an h4,.sec[class*="net-"] .demo h4,.sec[class*="net-"] th,.sec[class*="net-"] td.eng,.sec[class*="net-"] .demo li:first-child .dv{color:var(--net-ink)}
+.sec[class*="net-"] .ast{color:var(--net)}
+.sec[class*="net-"] .kpi.hl .ast,.sec[class*="net-"] .feature .ast,.sec[class*="net-"] .note-card.taupe .ast,.sec[class*="net-"] .net-banner .ast,.ov.hl[class*="net-"] .ast{color:rgba(255,255,255,.78)}
+.sec[class*="net-"] .mini>div:first-child{background:var(--net-soft)}
+.sec[class*="net-"] .mini>div:first-child .mv{color:var(--net-ink)}
+.sec[class*="net-"] .demo .bar{background:var(--net-soft)}
+.sec[class*="net-"] .demo .bar i{background:var(--net)}
+.ov[class*="net-"]{border-top:4px solid var(--net)}
+.ov[class*="net-"] .ov-net{color:var(--net-ink)}
+.ov.hl[class*="net-"]{background:var(--net-bg);border-top:0}
+.ov.hl[class*="net-"] .ov-net{color:#fff}
+.ov .ov-net{display:flex;align-items:center;gap:8px}
+.ndot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--net,var(--taupe));flex:none}
+.ov.hl .ndot{background:#fff}
+.chart-head h4{display:flex;align-items:center;gap:8px}
+.sm .net{display:flex;align-items:center;gap:7px}
+.nlogo{display:inline-grid;place-items:center;flex:none;width:46px;height:46px;padding:9px;background:#fff;border-radius:13px;box-shadow:0 8px 20px -12px rgba(0,0,0,.45)}
+.nlogo img,.nlogo-s img{width:100%;height:100%;object-fit:contain}
+.nlogo-s{display:inline-grid;place-items:center;flex:none;width:20px;height:20px;padding:2px;background:#fff;border-radius:6px}
+.nb-top{display:flex;align-items:center;gap:14px}
+.nav a[data-sec="instagram"]::before,.nav a[data-sec="facebook"]::before,.nav a[data-sec="linkedin"]::before,.nav a[data-sec="pinterest"]::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.nav a[data-sec="instagram"]::before{background:#C13584}
+.nav a[data-sec="facebook"]::before{background:#1877F2}
+.nav a[data-sec="linkedin"]::before{background:#0A66C2}
+.nav a[data-sec="pinterest"]::before{background:#E60023}
+
+/* ----- Animations (désactivées si l'appareil demande moins de mouvement) ----- */
+.card{transition:box-shadow .25s ease}
+@media (hover:hover){.card:not(.an):not(.lex):not(.soft):hover{box-shadow:0 1px 2px rgba(51,41,31,.05),0 22px 40px -24px rgba(51,41,31,.42)}}
+@keyframes monte{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.anim .rv{opacity:0;transform:translateY(22px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease}
+.anim .rv.vu{opacity:1;transform:none}
+.anim .hero .chip,.anim .hero h1,.anim .hero .period,.anim .hero .subtitle,.anim .mpills,.anim .hl-list li{animation:monte .8s cubic-bezier(.2,.7,.2,1) both}
+.anim .hero h1{animation-delay:.08s}.anim .hero .period{animation-delay:.16s}.anim .hero .subtitle{animation-delay:.22s}.anim .mpills{animation-delay:.3s}
+.anim .hl-list li:nth-child(1){animation-delay:.25s}.anim .hl-list li:nth-child(2){animation-delay:.37s}.anim .hl-list li:nth-child(3){animation-delay:.49s}
+.anim .chart .bar-g{transform:scaleY(0);transform-box:fill-box;transform-origin:50% 100%;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.anim .chart.go .bar-g{transform:scaleY(1)}
+.anim .chart .vlab,.anim .chart .pt{opacity:0;transition:opacity .45s ease .75s}
+.anim .chart.go .vlab,.anim .chart.go .pt{opacity:1}
+.anim .chart .ln{stroke-dasharray:var(--len,2000);stroke-dashoffset:var(--len,2000);transition:stroke-dashoffset 1.5s cubic-bezier(.45,0,.2,1)}
+.anim .chart.go .ln{stroke-dashoffset:0}
+.anim .chart .ar{opacity:0;transition:opacity 1s ease .6s}
+.anim .chart.go .ar{opacity:1}
+.anim .demo .bar i{transform:scaleX(0);transform-origin:0 50%;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.anim .demo.vu .bar i{transform:scaleX(1)}
+
 @media print{
   .topbar,.mpills,#gate,footer .out,details.data,.preview-bar{display:none!important}
   body{background:#fff}
   .card,.net-banner,.feature{break-inside:avoid;box-shadow:none}
+  .anim .rv{opacity:1!important;transform:none!important}
+  .anim .chart .bar-g,.anim .demo .bar i{transform:none!important}
+  .anim .chart .ln{stroke-dashoffset:0!important}
+  .anim .chart .vlab,.anim .chart .pt,.anim .chart .ar{opacity:1!important}
 }
 </style>
 </head>
@@ -382,7 +440,11 @@ var MODE = "__MODE__";
 var IMG = {logoBlanc:"__LOGO_BLANC__", logoFonce:"__LOGO_FONCE__", favicon:"__FAVICON__"};
 Array.prototype.forEach.call(document.querySelectorAll("img[data-img]"),function(el){el.src=IMG[el.getAttribute("data-img")];});
 document.getElementById("favicon").href=IMG.favicon;
+var LOGOS = __LOGOS__;
 var PAYLOAD = JSON.parse(document.getElementById("payload").textContent);
+/* Animations : seulement si l'appareil ne demande pas de réduire les mouvements */
+var MOTION=!!(window.matchMedia&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&("IntersectionObserver" in window)&&window.requestAnimationFrame);
+if(MOTION)document.documentElement.classList.add("anim");
 
 /* ================= Outils ================= */
 function $(sel,r){return (r||document).querySelector(sel);}
@@ -658,7 +720,7 @@ function audienceBlocks(eyebrow,list){
       var ul=h("ul");
       g.items.forEach(function(it){
         var bar=h("span",{class:"bar","aria-hidden":"true"}),fill=document.createElement("i");
-        fill.style.width=(mx>0?Math.max(it[1]/mx*100,1):0).toFixed(1)+"%";bar.appendChild(fill);
+        fill.style.width=(mx>0?Math.max(it[1]/mx*100,1):0).toFixed(1)+"%";fill.style.transitionDelay=(ul.children.length*80)+"ms";bar.appendChild(fill);
         ul.appendChild(h("li",null,h("span",{class:"dl",text:it[0]}),h("span",{class:"dv",text:pct(it[1],2)}),bar));
       });
       return h("div",{class:"card demo"},h("h4",{text:g.title}),ul,g.note?h("p",{class:"dnote"},rich(g.note)):null);
@@ -718,6 +780,39 @@ function drawCharts(force){
     var w=Math.floor(c.box.clientWidth);
     if(!w||(!force&&w===c.w))return;
     c.w=w;c.box.textContent="";c.box.appendChild(c.draw(w));
+    Array.prototype.forEach.call(c.box.querySelectorAll(".ln"),function(p){try{p.style.setProperty("--len",Math.ceil(p.getTotalLength())+1);}catch(e){}});
+  });
+}
+/* Apparition des blocs au défilement, compteurs et graphiques animés */
+function countUp(el){
+  if(!MOTION||el.__fait)return;el.__fait=true;
+  var node=null;
+  for(var i=0;i<el.childNodes.length;i++){var c=el.childNodes[i];if(c.nodeType===3&&/\d/.test(c.nodeValue)){node=c;break;}}
+  if(!node)return;
+  var final=node.nodeValue,mm=final.match(/^(\D*?)(\d+(?:,\d+)?)(\D*)$/);if(!mm)return;
+  var avant=mm[1],apres=mm[3],dec=(mm[2].split(",")[1]||"").length,cible=parseFloat(mm[2].replace(",","."));
+  if(!(cible>0))return;
+  var t0=null,duree=Math.min(1700,750+String(Math.round(cible)).length*160);
+  function fmt(v){return avant+v.toFixed(dec).replace(".",",")+apres;}
+  function pas(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/duree),e=1-Math.pow(1-p,3);node.nodeValue=p<1?fmt(cible*e):final;if(p<1)requestAnimationFrame(pas);}
+  node.nodeValue=fmt(0);requestAnimationFrame(pas);
+}
+var VUES=MOTION?new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(!en.isIntersecting)return;
+    var el=en.target;VUES.unobserve(el);el.classList.add("vu");setTimeout(function(){el.style.transitionDelay="";},1500);
+    Array.prototype.forEach.call(el.querySelectorAll(".kpi-value,.ov-val,.mv,.fv,.big"),countUp);
+    Array.prototype.forEach.call(el.querySelectorAll(".chart"),function(c){c.classList.add("go");});
+  });
+},{rootMargin:"0px 0px -6% 0px",threshold:0.08}):null;
+function animer(racine){
+  if(!MOTION)return;
+  Array.prototype.forEach.call(racine.querySelectorAll(".card,.net-banner,.shead,.ahead,.intro"),function(el){
+    if(el.parentNode&&el.parentNode.closest&&el.parentNode.closest(".rv"))return;
+    el.classList.add("rv");
+    var p=el.parentNode;
+    if(p&&p.classList&&(p.classList.contains("grid")||p.classList.contains("sm"))){var i=Array.prototype.indexOf.call(p.children,el);el.style.transitionDelay=Math.min(i,6)*80+"ms";}
+    VUES.observe(el);
   });
 }
 window.addEventListener("resize",function(){clearTimeout(drawCharts.t);drawCharts.t=setTimeout(function(){drawCharts(false);},120);});
@@ -739,7 +834,12 @@ function hover(el,on,off){
   el.addEventListener("focus",on);el.addEventListener("blur",off);
 }
 var COUL="#8C7058",COUL_PASSE="#E3D6CA";
+var NETCOL={instagram:["#C13584","#EFC9DD"],facebook:["#1877F2","#C5DBFB"],linkedin:["#0A66C2","#C3D9EF"],pinterest:["#E60023","#F7C2CA"]};
+/* Logo officiel du réseau s'il a été déposé dans src/img/reseaux, sinon une pastille de couleur */
+function logo(net,cls){return LOGOS[net]?h("span",{class:cls||"nlogo"},h("img",{src:LOGOS[net],alt:""})):null;}
+function marque(net){return logo(net,"nlogo-s")||h("i",{class:"ndot","aria-hidden":"true"});}
 function lineChart(points,opts){
+  var col=opts.color||COUL;
   return chartBox(function(W){
     var H=150,pl=44,pr=10,pt=10,pb=24;
     var vals=points.map(function(p){return p.v;});
@@ -755,11 +855,11 @@ function lineChart(points,opts){
       var show=i===last||(i%every===0&&last-i>=every);
       if(show)svg.appendChild(s("text",{class:"axis"+(i===last?" cur":""),x:X(i),y:H-6,"text-anchor":i===0?"start":i===last?"end":"middle"},p.lab));});
     var d=points.map(function(p,i){return (i?"L":"M")+X(i).toFixed(1)+" "+Y(p.v).toFixed(1);}).join(" ");
-    svg.appendChild(s("path",{d:d+" L"+X(last).toFixed(1)+" "+(H-pb)+" L"+X(0).toFixed(1)+" "+(H-pb)+" Z",fill:COUL,"fill-opacity":"0.1"}));
-    svg.appendChild(s("path",{d:d,fill:"none",stroke:COUL,"stroke-width":"2","stroke-linejoin":"round","stroke-linecap":"round"}));
-    svg.appendChild(s("circle",{cx:X(last),cy:Y(points[last].v),r:5,fill:COUL,stroke:"#fff","stroke-width":2}));
+    svg.appendChild(s("path",{class:"ar",d:d+" L"+X(last).toFixed(1)+" "+(H-pb)+" L"+X(0).toFixed(1)+" "+(H-pb)+" Z",fill:col,"fill-opacity":"0.1"}));
+    svg.appendChild(s("path",{class:"ln",d:d,fill:"none",stroke:col,"stroke-width":"2.2","stroke-linejoin":"round","stroke-linecap":"round"}));
+    svg.appendChild(s("circle",{class:"pt",cx:X(last),cy:Y(points[last].v),r:5,fill:col,stroke:"#fff","stroke-width":2}));
     var cross=s("line",{x1:0,x2:0,y1:pt,y2:H-pb,stroke:"#D9CBBE","stroke-width":1,visibility:"hidden"});
-    var dot=s("circle",{r:5,fill:COUL,stroke:"#fff","stroke-width":2,visibility:"hidden"});
+    var dot=s("circle",{r:5,fill:col,stroke:"#fff","stroke-width":2,visibility:"hidden"});
     svg.appendChild(cross);svg.appendChild(dot);
     var bw=(W-pl-pr)/Math.max(last,1);
     points.forEach(function(p,i){
@@ -783,7 +883,7 @@ function columnChart(points,opts){
     svg.appendChild(s("line",{class:"grid-l",x1:pl,x2:W-pr,y1:H-pb,y2:H-pb}));
     points.forEach(function(p,i){
       var cx=pl+band*i+band/2,x=cx-bw/2,y=Y(p.v),hgt=Math.max(H-pb-y,1),cur=p.id===opts.cur,r=Math.min(4,bw/2,hgt);
-      svg.appendChild(s("path",{d:"M"+x+" "+(H-pb)+" V"+(y+r)+" Q"+x+" "+y+" "+(x+r)+" "+y+" H"+(x+bw-r)+" Q"+(x+bw)+" "+y+" "+(x+bw)+" "+(y+r)+" V"+(H-pb)+" Z",fill:cur?COUL:COUL_PASSE}));
+      svg.appendChild(s("path",{class:"bar-g",style:"transition-delay:"+(i*110)+"ms",d:"M"+x+" "+(H-pb)+" V"+(y+r)+" Q"+x+" "+y+" "+(x+r)+" "+y+" H"+(x+bw-r)+" Q"+(x+bw)+" "+y+" "+(x+bw)+" "+(y+r)+" V"+(H-pb)+" Z",fill:cur?(opts.color||COUL):(opts.past||COUL_PASSE)}));
       svg.appendChild(s("text",{class:"vlab",x:cx,y:y-7,"text-anchor":"middle"},opts.fmt(p.v)));
       svg.appendChild(s("text",{class:"axis"+(cur?" cur":""),x:cx,y:H-8,"text-anchor":"middle"},p.lab));
       var hit=s("rect",{class:"hit",x:pl+band*i,y:0,width:band,height:H-pb,tabindex:"0","aria-label":p.full+" : "+opts.full(p.v)});
@@ -798,12 +898,12 @@ function seriesUpTo(m,getter,limit){
   for(var j=Math.max(0,i-(limit||6)+1);j<=i;j++){var v=getter(MONTHS[j]);if(v!=null)out.push({id:MONTHS[j].id,v:v,lab:courtMois(MONTHS[j]),full:libMois(MONTHS[j])});}
   return out;
 }
-function trendCard(m,title,getter,full){
+function trendCard(m,title,getter,full,net){
   var pts=seriesUpTo(m,getter,6);
   if(pts.length<2)return null;
-  return h("div",{class:"card"},
-    h("div",{class:"chart-head"},h("h4",null,rich(title)),h("span",{class:"hint",text:pts.length+" derniers mois"})),
-    columnChart(pts,{cur:m.id,fmt:compact,full:full,aria:title.replace(/\*/g,"")+" : "+pts.map(function(p){return p.full+" "+full(p.v);}).join(", ")}),
+  return h("div",{class:"card trend net-"+net},
+    h("div",{class:"chart-head"},h("h4",null,marque(net),h("span",null,rich(title))),h("span",{class:"hint",text:pts.length+" derniers mois"})),
+    columnChart(pts,{cur:m.id,fmt:compact,full:full,color:NETCOL[net][0],past:NETCOL[net][1],aria:title.replace(/\*/g,"")+" : "+pts.map(function(p){return p.full+" "+full(p.v);}).join(", ")}),
     dataTable(["Mois","Valeur"],pts.map(function(p){return [p.full,full(p.v)];})));
 }
 
@@ -835,8 +935,8 @@ function secVueEnsemble(m,prevM){
       val=entier(kd.v);
       if(!sub)sub="abonnés"+(kd.pill?" · "+kd.pill.t.split(" · ").pop():"");
     }
-    cards.push(h("div",{class:"card ov"+(hl.indexOf(net)>=0?" hl on-taupe":"")},
-      h("div",{class:"ov-net",text:NAME[net]}),h("div",{class:"ov-val",text:val}),h("div",{class:"ov-sub"},rich(sub)),
+    cards.push(h("div",{class:"card ov net-"+net+(hl.indexOf(net)>=0?" hl on-taupe":"")},
+      h("div",{class:"ov-net"},marque(net),NAME[net]),h("div",{class:"ov-val",text:val}),h("div",{class:"ov-sub"},rich(sub)),
       pill?h("div",{class:"kpi-foot"},pillEl(pill)):null,
       o.note||o.strong?h("div",{class:"ov-note"},o.note?rich(o.note):null,o.strong?h("strong",null,rich(o.strong)):null):null));
   });
@@ -854,23 +954,23 @@ function secVueEnsemble(m,prevM){
     var pts=ids.map(function(id){return {id:id,v:followersAt(n[0],id),lab:MOIS_C[ym(id).m-1],full:"Fin "+deMois(id)+" "+ym(id).y};}).filter(function(p){return p.v!=null;});
     if(pts.length<2)return;
     var g=pts[pts.length-1].v-pts[0].v,nm=pts.length-1;
-    sm.appendChild(h("div",{class:"card"},
-      h("div",{class:"top"},h("div",null,h("div",{class:"net",text:n[1]}),h("div",{class:"big",text:entier(pts[pts.length-1].v)})),
+    sm.appendChild(h("div",{class:"card net-"+n[0]},
+      h("div",{class:"top"},h("div",null,h("div",{class:"net"},marque(n[0]),n[1]),h("div",{class:"big",text:entier(pts[pts.length-1].v)})),
         h("div",{class:"grow "+(g>0?"good":g<0?"bad":""),text:signe(g,entier)+" en "+nm+" mois"})),
-      lineChart(pts,{unit:"abonnés",aria:"Abonnés "+n[1]+" : "+pts.map(function(p){return p.full+" "+entier(p.v);}).join(", ")}),
+      lineChart(pts,{unit:"abonnés",color:NETCOL[n[0]][0],aria:"Abonnés "+n[1]+" : "+pts.map(function(p){return p.full+" "+entier(p.v);}).join(", ")}),
       dataTable(["Fin de mois","Abonnés"],pts.map(function(p){return [p.full,entier(p.v)];}))));
   });
   if(sm.children.length){sec.appendChild(shead("Communautés","Évolution des abonnés, fin de mois"));sec.appendChild(sm);}
   var trends=[
-    trendCard(m,"Instagram · vues*",function(x){return kv(x.instagram,"views");},function(v){return entier(v)+" vues";}),
-    trendCard(m,"Facebook · vues* de contenu",function(x){return kv(x.facebook,"views");},function(v){return entier(v)+" vues";}),
-    trendCard(m,"LinkedIn · impressions*",function(x){return kv(x.linkedin,"impressions");},function(v){return entier(v)+" impressions";}),
-    trendCard(m,"Pinterest · impressions*",function(x){return kv(x.pinterest,"impressions");},function(v){return entier(v)+" impressions";})
+    trendCard(m,"Instagram · vues*",function(x){return kv(x.instagram,"views");},function(v){return entier(v)+" vues";},"instagram"),
+    trendCard(m,"Facebook · vues* de contenu",function(x){return kv(x.facebook,"views");},function(v){return entier(v)+" vues";},"facebook"),
+    trendCard(m,"LinkedIn · impressions*",function(x){return kv(x.linkedin,"impressions");},function(v){return entier(v)+" impressions";},"linkedin"),
+    trendCard(m,"Pinterest · impressions*",function(x){return kv(x.pinterest,"impressions");},function(v){return entier(v)+" impressions";},"pinterest")
   ].filter(Boolean);
   if(trends.length){sec.appendChild(shead("Tendances","La visibilité, mois après mois"));sec.appendChild(h("div",{class:"grid g2"},trends));}
   return sec;
 }
-function banner(num,title,sub){return h("div",{class:"net-banner on-taupe"},h("span",{class:"chip",text:"Réseau "+num}),h("h2",{text:title}),h("i",{class:"rule","aria-hidden":"true"}),sub?h("div",{class:"sub",text:sub}):null);}
+function banner(num,title,sub,net){return h("div",{class:"net-banner on-taupe"},h("div",{class:"nb-top"},logo(net,"nlogo"),h("span",{class:"chip",text:"Réseau "+num})),h("h2",{text:title}),h("i",{class:"rule","aria-hidden":"true"}),sub?h("div",{class:"sub",text:sub}):null);}
 function hintOf(net,key,def){return get(CUR,[net,"hints",key])||def||null;}
 function contenus(sec){
   var p=kv(sec,"posts"),r=kv(sec,"reels"),st=kv(sec,"stories"),out=[];
@@ -885,7 +985,7 @@ function pmLabel(prevM,m){
 }
 function secInstagram(m,prevM,num){
   var g=m.instagram;if(!g)return null;
-  var sec=h("section",{class:"sec",id:"instagram"},banner(num,"Instagram",g.tagline||"atelier.fb"));
+  var sec=h("section",{class:"sec net-instagram",id:"instagram"},banner(num,"Instagram",g.tagline||"atelier.fb","instagram"));
   var t1=tiles(m,"instagram",["followers","followersGained","followersLost","netFollowers","accountsEngaged","contents"],prevM,{hl:["followers"],tall:1});
   if(t1.length){sec.appendChild(shead("Instagram","Croissance de la communauté",hintOf("instagram","growth",pmLabel(prevM,m))));sec.appendChild(grid(t1));}
   block(sec,featureCards(g.features));
@@ -915,7 +1015,7 @@ function secInstagram(m,prevM,num){
 }
 function secFacebook(m,prevM,num){
   var f=m.facebook;if(!f)return null;
-  var sec=h("section",{class:"sec",id:"facebook"},banner(num,"Facebook",f.tagline||"Atelier FB"));
+  var sec=h("section",{class:"sec net-facebook",id:"facebook"},banner(num,"Facebook",f.tagline||"Atelier FB","facebook"));
   var t1=tiles(m,"facebook",["followers","contents","stories","followersGained","followersLost"],prevM,{hl:["followers"]});
   if(t1.length){sec.appendChild(shead("Facebook","Croissance de la communauté",hintOf("facebook","growth",pmLabel(prevM,m))));sec.appendChild(grid(t1));}
   block(sec,featureCards(f.features));
@@ -939,7 +1039,7 @@ function secFacebook(m,prevM,num){
 }
 function secLinkedin(m,prevM,num){
   var l=m.linkedin;if(!l)return null;
-  var sec=h("section",{class:"sec",id:"linkedin"},banner(num,"LinkedIn",l.tagline||"Atelier FB"));
+  var sec=h("section",{class:"sec net-linkedin",id:"linkedin"},banner(num,"LinkedIn",l.tagline||"Atelier FB","linkedin"));
   var t1=tiles(m,"linkedin",["followers","impressions","pageViews","uniqueVisitors","paidFollowers","posts"],prevM,{hl:["followers"]});
   if(t1.length){sec.appendChild(shead("LinkedIn","Croissance et visibilité",hintOf("linkedin","growth",kv(l,"posts")!=null?entier(kv(l,"posts"))+" publication"+(kv(l,"posts")>1?"s":""):null)));sec.appendChild(grid(t1));}
   block(sec,featureCards(l.features));
@@ -952,7 +1052,7 @@ function secLinkedin(m,prevM,num){
 }
 function secPinterest(m,prevM,num){
   var p=m.pinterest;if(!p)return null;
-  var sec=h("section",{class:"sec",id:"pinterest"},banner(num,"Pinterest",p.tagline||"atelierFBparis"));
+  var sec=h("section",{class:"sec net-pinterest",id:"pinterest"},banner(num,"Pinterest",p.tagline||"atelierFBparis","pinterest"));
   var t1=tiles(m,"pinterest",["impressions","pins","interactions","pinClicks","outboundClicks","saves","engagement","followers"],prevM,{hl:["impressions"]});
   var pins=kv(p,"pins");
   if(t1.length){sec.appendChild(shead("Pinterest","Pins* et impressions*",hintOf("pinterest","growth",pins!=null?entier(pins)+" pin"+(pins>1?"s":"")+" publié"+(pins>1?"s":""):null)));sec.appendChild(grid(t1));}
@@ -1027,6 +1127,8 @@ function render(id){
   parts.forEach(function(x){if(x)wrap.appendChild(x);});
   main.appendChild(wrap);
   drawCharts(true);
+  animer(main);
+  Array.prototype.forEach.call(document.querySelectorAll("#highlights strong"),function(el,i){if(MOTION)setTimeout(function(){countUp(el);},300+i*120);});
   Array.prototype.forEach.call($("#mpills").children,function(b){b.setAttribute("aria-pressed",b.dataset.id===m.id?"true":"false");});
   $("#msel").value=m.id;
   var nav=$("#nav");nav.textContent="";
